@@ -1,0 +1,26 @@
+{
+  "name": "WH40K Book Tracker",
+  "short_name": "WH40K Books",
+  "description": "Track your Warhammer 40,000 book collection with ease",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#8b4513",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["books", "productivity", "utilities"],
+  "screenshots": []
+}
